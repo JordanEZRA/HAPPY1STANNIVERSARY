@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: pink;
+    background-image: url("love.png");
+    background-repeat: no-repeat;      /* Prevent repeating */
+    background-position: center;       /* Center the image */
+    background-size: 660px 900px;        /* Set size to 30px */
+    color: white;
+    text-align: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+
+.container {
+    position: relative;
+    top: 30%;
+    transform: translateY(-50%);
+    animation: floatUp 2s ease-in-out;
+}
+
+.title {
+    font-size: 3rem;
+    animation: glow 2s infinite alternate;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.romantic-btn {
+    padding: 12px 30px;
+    background: white;
+    color: #ff4e8a;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.4s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.romantic-btn:hover {
+    background: #ff4e8a;
+    color: white;
+    transform: scale(1.1);
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 25px pink; }
+}
+
+@keyframes floatUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(-50%); }
+}
+
+.fade-in {
+    animation: fadePage 1s ease-in;
+}
+
+@keyframes fadePage {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Floating Hearts */
+.hearts::before {
+    position: absolute;
+    font-size: 2rem;
+    animation: floatHearts 10s linear infinite;
+
+}
+
+@keyframes floatHearts {
+    0% { transform: translateY(100vh); }
+    100% { transform: translateY(-10vh); }
+}
+
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: #ff4e8a;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+    font-size: 7px;
+}
+
+.music-btn:hover {
+    background: #ff4e8a;
+    color: white;
+    transform: scale(1.1);
+}
+
+img {
+    width: 250px;       /* Change size here */
+    height: 300px;      /* Change size here */
+    object-fit: cover;  /* Prevent stretching */
+    margin: 10px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+/* ✨ Romantic Hover Effect */
+img:hover {
+    transform: scale(1.1);
+}
+
+
+h2 {
+    color: darkred;  /* You can change this color */
+}
+
+h3{
+    font color: darkorange;
+    text-shadow: 2px 2px 5px darkred;
+    font-size: 15px;
+}
